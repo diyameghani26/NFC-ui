@@ -3,7 +3,7 @@ import React from 'react'
 const App = () => {
   return (
     <div className="min-h-screen flex items-center justify-center p-6 bg-[#0a0a0a]">
-      <div className="grid gap-5 grid-cols-3 grid-rows-2 max-w-5xl">
+      <div className="grid gap-7 grid-cols-3 grid-rows-2 max-w-5xl">
         
         {/* Text Card */}
         <div className="col-span-1 row-span-1 bg-zinc-800 rounded-4xl border-1 border-gray-600 p-6 flex flex-col  justify-center hover:scale-105 transition-all">

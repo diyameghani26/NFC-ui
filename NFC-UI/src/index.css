@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+
+
+
+
+@font-face {
+    font-family: "MyFont";
+    src: url("..\public\ScienceGothic-VariableFont_CTRS,slnt,wdth,wght.ttf");
+}
